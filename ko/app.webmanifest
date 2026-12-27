@@ -1,0 +1,35 @@
+{
+ "id": "/",
+ "name": "ODYSSORA",
+ "short_name": "ODYSSORA",
+ "description": "조금 다른 궤도에서 온 영화와 시리즈.",
+ "lang": "ko",
+ "start_url": "/ko/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#050609",
+ "theme_color": "#050609",
+ "categories": [
+  "entertainment"
+ ],
+ "icons": [
+  {
+   "src": "/icon/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

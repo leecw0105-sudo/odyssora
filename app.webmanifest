@@ -1,0 +1,35 @@
+{
+ "id": "/",
+ "name": "ODYSSORA",
+ "short_name": "ODYSSORA",
+ "description": "Films and series from a slightly different orbit.",
+ "lang": "en",
+ "start_url": "/",
+ "scope": "/",
+ "display": "standalone",
+ "background_color": "#050609",
+ "theme_color": "#050609",
+ "categories": [
+  "entertainment"
+ ],
+ "icons": [
+  {
+   "src": "/icon/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/icon/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
