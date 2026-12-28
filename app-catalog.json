@@ -313,6 +313,46 @@
       "portrait": "https://odyssora.com/m/h_chair_p.webp"
     },
     {
+      "id": "ant",
+      "kind": "film",
+      "title": {
+        "en": "The Ant and the Big Shot",
+        "ko": "개미와 거물"
+      },
+      "about": {
+        "en": "Big shots talk big. They write very, very small.",
+        "ko": "거물은 크게 말하고, 깨알같이 적습니다."
+      },
+      "regions": [],
+      "by": {
+        "en": "The Ant and the Big Shot",
+        "ko": "개미와 거물"
+      },
+      "credit": {
+        "en": "An ODYSSORA original series",
+        "ko": "오디소라 오리지널 시리즈"
+      },
+      "license": "ODYSSORA original",
+      "source": "https://odyssora.com/ant/",
+      "episodes": [
+        {
+          "id": "kIrmzZZHb3M",
+          "title": {
+            "en": "Pandemics, Earthquakes and Zuckerberg’s Hobby",
+            "ko": "전염병, 지진, 그리고 저커버그의 취미"
+          },
+          "yt": "kIrmzZZHb3M",
+          "sec": 451.02,
+          "image": "https://odyssora.com/a/c-kIrmzZZHb3M.webp",
+          "files": [
+            "https://odyssora.com/own/kIrmzZZHb3M.mp4"
+          ]
+        }
+      ],
+      "wide": "https://odyssora.com/m/h_ant_w.webp",
+      "portrait": "https://odyssora.com/m/h_ant_p.webp"
+    },
+    {
       "id": "dots",
       "kind": "short",
       "title": {
