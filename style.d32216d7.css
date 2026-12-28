@@ -1,6 +1,6 @@
-@font-face{font-family:Jost;src:url(font/jost.14add4ff.woff) format("woff");font-weight:100 900;font-display:swap}
-@font-face{font-family:Kr;src:url(font/ko.14add4ff.woff) format("woff");font-weight:400;font-display:swap;unicode-range:U+1100-11FF,U+3000-303F,U+3130-318F,U+AC00-D7AF,U+2190,U+2192,U+266A}
-@font-face{font-family:Kr;src:url(font/ko6.14add4ff.woff) format("woff");font-weight:600;font-display:swap;unicode-range:U+1100-11FF,U+3000-303F,U+3130-318F,U+AC00-D7AF,U+2190,U+2192,U+266A}
+@font-face{font-family:Jost;src:url(font/jost.d32216d7.woff) format("woff");font-weight:100 900;font-display:swap}
+@font-face{font-family:Kr;src:url(font/ko.d32216d7.woff) format("woff");font-weight:400;font-display:swap;unicode-range:U+1100-11FF,U+3000-303F,U+3130-318F,U+AC00-D7AF,U+2190,U+2192,U+266A}
+@font-face{font-family:Kr;src:url(font/ko6.d32216d7.woff) format("woff");font-weight:600;font-display:swap;unicode-range:U+1100-11FF,U+3000-303F,U+3130-318F,U+AC00-D7AF,U+2190,U+2192,U+266A}
 :root{--bg:#050609;--ink:#F6F3EC;--sun:#FFF1DA;--gold:#F6C889;--dusk:#8E6A45;--soft:rgba(246,243,236,.72);
 --ease:cubic-bezier(.22,.7,.12,1);--pad:22px;--safe:env(safe-area-inset-bottom,0px);--sb:calc(var(--safe) + var(--dock,0px));--st:env(safe-area-inset-top,0px);--peek:88px}
 *{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
@@ -119,6 +119,7 @@ html:not(.in-room) #room{background:none;pointer-events:none;overflow:hidden}htm
 #bar{position:absolute;left:0;right:0;top:0;height:calc(54px + var(--st));padding:var(--st) 6px 0;display:flex;align-items:center}
 #bar button{width:48px;height:48px;display:grid;place-items:center;flex:none}
 #bar p{flex:1;min-width:0;text-align:center;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#bar p.wrap{white-space:normal;text-wrap:balance;line-height:1.25;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
 #cc{position:absolute;display:flex;flex-direction:column;align-items:center;justify-content:safe center;overflow:auto;overflow-wrap:anywhere;touch-action:pan-y;text-align:center;font-size:18px;line-height:1.28;text-wrap:balance;white-space:pre-line}
 #cc.q{font-size:14.5px;color:var(--soft)}
 #cc a{color:var(--gold);text-underline-offset:4px;padding:0 12px;line-height:44px;display:inline-block;font-size:15.5px}
