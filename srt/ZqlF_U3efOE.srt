@@ -1,0 +1,64 @@
+1
+00:00:00,000 --> 00:00:02,020
+The grid didn't run out of power.
+
+2
+00:00:02,050 --> 00:00:05,900
+For 2029, it fell 16,313 MW short
+on contracted capacity.
+
+3
+00:00:05,930 --> 00:00:09,220
+PJM serves 67 million people
+across 13 U.S. states.
+
+4
+00:00:09,250 --> 00:00:12,900
+Yesterday's auction left a gap
+of 16,313 MW.
+
+5
+00:00:12,930 --> 00:00:14,340
+2.4 times the last gap.
+
+6
+00:00:14,370 --> 00:00:17,800
+Target reserve margin: 20.4%.
+Actual: 8.0%.
+
+7
+00:00:17,830 --> 00:00:19,330
+Third miss in a row.
+
+8
+00:00:19,360 --> 00:00:22,430
+The price hit the cap:
+$337.83 per MW-day.
+
+9
+00:00:22,460 --> 00:00:25,780
+Without the cap, it would've hit $594.48.
+
+10
+00:00:25,810 --> 00:00:29,390
+Demand rose. Suppliers offered
+6,061 MW less.
+
+11
+00:00:29,420 --> 00:00:33,790
+New capacity: 1,344 MW.
+That's just 8% of the shortfall.
+
+12
+00:00:34,050 --> 00:00:37,070
+Data center demand grows
+twice as fast as capacity.
+
+13
+00:00:37,100 --> 00:00:38,660
+Plants took direct deals.
+
+14
+00:00:38,700 --> 00:00:42,620
+The cost of insuring what's left
+could end up on your power bill.

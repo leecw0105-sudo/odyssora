@@ -1,0 +1,24 @@
+1
+00:00:00,900 --> 00:00:02,430
+Just across the street.
+
+2
+00:00:05,000 --> 00:00:08,400
+Yes, sir. First, the fountain.
+
+3
+00:00:10,600 --> 00:00:13,900
+And here we have... the fountain.
+
+4
+00:00:14,200 --> 00:00:17,320
+One low-cost AI task
+Distance: 277,000 tokens
+
+5
+00:00:17,500 --> 00:00:19,340
+Just across the street.
+
+6
+00:00:21,100 --> 00:00:23,200
+Check the distance, not the fare.

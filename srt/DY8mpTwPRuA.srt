@@ -1,0 +1,110 @@
+1
+00:00:00,000 --> 00:00:03,850
+1945. An engineer stands
+in front of a radar set.
+
+2
+00:00:03,890 --> 00:00:06,750
+Chocolate melts in his pocket.
+Drip, drip, drip.
+
+3
+00:00:06,790 --> 00:00:08,010
+At Raytheon,
+
+4
+00:00:08,050 --> 00:00:10,920
+he held corn kernels up to the radar.
+
+5
+00:00:10,960 --> 00:00:12,790
+Pop, pop! Flying popcorn!
+
+6
+00:00:12,820 --> 00:00:14,090
+Next, a raw egg.
+
+7
+00:00:14,110 --> 00:00:15,840
+It shakes, then... bang!
+
+8
+00:00:15,880 --> 00:00:17,520
+Chaos in the lab.
+
+9
+00:00:17,550 --> 00:00:19,160
+He filed for a patent.
+
+10
+00:00:19,190 --> 00:00:21,330
+October 8, 1945.
+
+11
+00:00:21,360 --> 00:00:25,790
+1947. Meet the Radarange,
+the first commercial microwave oven.
+
+12
+00:00:25,810 --> 00:00:28,610
+1.8 m tall. 340 kg.
+
+13
+00:00:28,640 --> 00:00:30,310
+As tall as a person!
+
+14
+00:00:30,340 --> 00:00:34,110
+So why does the food get hot
+while the dish stays cool?
+
+15
+00:00:34,140 --> 00:00:36,240
+The secret? Water molecules.
+
+16
+00:00:36,270 --> 00:00:38,560
+The oven emits waves at 2.45 GHz.
+
+17
+00:00:38,600 --> 00:00:42,610
+That's 2.45 billion cycles per second.
+
+18
+00:00:42,640 --> 00:00:45,910
+Water molecules keep turning
+as the waves pass.
+
+19
+00:00:45,940 --> 00:00:48,030
+They collide and generate heat.
+
+20
+00:00:48,060 --> 00:00:50,810
+Microwaves go through glass and ceramic.
+
+21
+00:00:50,840 --> 00:00:52,920
+Only the water generates heat.
+
+22
+00:00:52,950 --> 00:00:55,090
+The soup is full of water.
+It boils,
+
+23
+00:00:55,120 --> 00:00:56,760
+but the bowl stays cool.
+
+24
+00:00:56,790 --> 00:00:59,820
+That's why the food heats up first.
+
+25
+00:00:59,850 --> 00:01:02,570
+One chocolate bar changed
+the way we eat.
+
+26
+00:01:02,610 --> 00:01:03,990
+See you next time!
