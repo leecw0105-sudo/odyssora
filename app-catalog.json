@@ -336,19 +336,6 @@
       "source": "https://odyssora.com/ant/",
       "episodes": [
         {
-          "id": "77KB1Z2-G6k",
-          "title": {
-            "en": "The Line I Walked Right Over",
-            "ko": "연봉 1달러인 남자를 지키는 값, 320억 원"
-          },
-          "yt": "77KB1Z2-G6k",
-          "sec": 343.17,
-          "image": "https://odyssora.com/a/c-77KB1Z2-G6k.webp",
-          "files": [
-            "https://odyssora.com/own/77KB1Z2-G6k.mp4"
-          ]
-        },
-        {
           "id": "1TYVZBJdiOI",
           "title": {
             "en": "Who Checked In Before Mom?",
@@ -359,6 +346,19 @@
           "image": "https://odyssora.com/a/c-1TYVZBJdiOI.webp",
           "files": [
             "https://odyssora.com/own/1TYVZBJdiOI.mp4"
+          ]
+        },
+        {
+          "id": "7cxKFRBMH5M",
+          "title": {
+            "en": "One Dollar, Three Wins",
+            "ko": "국민연금이 세 번 진 남자"
+          },
+          "yt": "7cxKFRBMH5M",
+          "sec": 288.566667,
+          "image": "https://odyssora.com/a/c-7cxKFRBMH5M.webp",
+          "files": [
+            "https://odyssora.com/own/7cxKFRBMH5M.mp4"
           ]
         }
       ],
