@@ -196,6 +196,20 @@
             "https://odyssora.com/own/rvTrJ6EzNws.mp4"
           ],
           "portrait": "https://odyssora.com/m/rvTrJ6EzNws_p.webp"
+        },
+        {
+          "id": "ZNfhWj6xeGo",
+          "title": {
+            "en": "Applause in Reverse",
+            "ko": "멕시코 주차장에서 후진하는데 왜 다들 박수를 칠까요"
+          },
+          "yt": "ZNfhWj6xeGo",
+          "sec": 27.754,
+          "image": "https://odyssora.com/a/c-ZNfhWj6xeGo.webp",
+          "files": [
+            "https://odyssora.com/own/ZNfhWj6xeGo.mp4"
+          ],
+          "portrait": "https://odyssora.com/m/ZNfhWj6xeGo_p.webp"
         }
       ],
       "wide": "https://odyssora.com/m/h_orbit_w.webp",
@@ -554,6 +568,34 @@
             "https://odyssora.com/own/aTwH52IICQY.mp4"
           ],
           "portrait": "https://odyssora.com/m/aTwH52IICQY_p.webp"
+        },
+        {
+          "id": "a86KKXYTcsI",
+          "title": {
+            "en": "The Two Giants Above Earth’s Core",
+            "ko": "땅속 2,900km, 대륙만 한 덩어리 둘의 정체는?"
+          },
+          "yt": "a86KKXYTcsI",
+          "sec": 28.0,
+          "image": "https://odyssora.com/a/c-a86KKXYTcsI.webp",
+          "files": [
+            "https://odyssora.com/own/a86KKXYTcsI.mp4"
+          ],
+          "portrait": "https://odyssora.com/m/a86KKXYTcsI_p.webp"
+        },
+        {
+          "id": "JivjoxmUXSA",
+          "title": {
+            "en": "The Core Inside the Core",
+            "ko": "언제부터 닫힌 핵 속 쇠공?"
+          },
+          "yt": "JivjoxmUXSA",
+          "sec": 28.0,
+          "image": "https://odyssora.com/a/c-JivjoxmUXSA.webp",
+          "files": [
+            "https://odyssora.com/own/JivjoxmUXSA.mp4"
+          ],
+          "portrait": "https://odyssora.com/m/JivjoxmUXSA_p.webp"
         },
         {
           "id": "DY8mpTwPRuA",
