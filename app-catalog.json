@@ -347,6 +347,19 @@
           "files": [
             "https://odyssora.com/own/DkmvsdMGmEY.mp4"
           ]
+        },
+        {
+          "id": "ghv_uoErGJs",
+          "title": {
+            "en": "Where Did Mom’s Money Sleep?",
+            "ko": "에어비앤비에 먼저 낸 방값, 97일 동안 어디서 묵었을까?"
+          },
+          "yt": "ghv_uoErGJs",
+          "sec": 313.766667,
+          "image": "https://odyssora.com/a/c-ghv_uoErGJs.webp",
+          "files": [
+            "https://odyssora.com/own/ghv_uoErGJs.mp4"
+          ]
         }
       ],
       "wide": "https://odyssora.com/m/h_ant_w.webp",
@@ -486,6 +499,48 @@
             "https://odyssora.com/own/P_dFKlEw9Zs.mp4"
           ],
           "portrait": "https://odyssora.com/m/P_dFKlEw9Zs_p.webp"
+        },
+        {
+          "id": "1eQD3u5PhGk",
+          "title": {
+            "en": "The Glacier That Bleeds",
+            "ko": "남극 하얀 빙하에서 왜 붉은 폭포가 흐를까요?"
+          },
+          "yt": "1eQD3u5PhGk",
+          "sec": 28.757,
+          "image": "https://odyssora.com/a/c-1eQD3u5PhGk.webp",
+          "files": [
+            "https://odyssora.com/own/1eQD3u5PhGk.mp4"
+          ],
+          "portrait": "https://odyssora.com/m/1eQD3u5PhGk_p.webp"
+        },
+        {
+          "id": "kUU0bAXovok",
+          "title": {
+            "en": "The Rocks That Seemed Too Young",
+            "ko": "세상에서 가장 깊은 바다에서 왜 이렇게 젊은 돌이 나왔을까요?"
+          },
+          "yt": "kUU0bAXovok",
+          "sec": 28.01,
+          "image": "https://odyssora.com/a/c-kUU0bAXovok.webp",
+          "files": [
+            "https://odyssora.com/own/kUU0bAXovok.mp4"
+          ],
+          "portrait": "https://odyssora.com/m/kUU0bAXovok_p.webp"
+        },
+        {
+          "id": "aTwH52IICQY",
+          "title": {
+            "en": "The Hole That Went Sideways",
+            "ko": "땅속에 시추관 5km가 남았는데 어떻게 더 깊이 팠을까요?"
+          },
+          "yt": "aTwH52IICQY",
+          "sec": 28.416667,
+          "image": "https://odyssora.com/a/c-aTwH52IICQY.webp",
+          "files": [
+            "https://odyssora.com/own/aTwH52IICQY.mp4"
+          ],
+          "portrait": "https://odyssora.com/m/aTwH52IICQY_p.webp"
         },
         {
           "id": "DY8mpTwPRuA",
@@ -709,6 +764,20 @@
             "https://odyssora.com/own/x3DeR_fRtM8.mp4"
           ],
           "portrait": "https://odyssora.com/m/x3DeR_fRtM8_p.webp"
+        },
+        {
+          "id": "XOIn54f57Sg",
+          "title": {
+            "en": "The 500,000-Won Question",
+            "ko": "배터리 수출 환급이 사라지면 차값도 50만 원 오를까요?"
+          },
+          "yt": "XOIn54f57Sg",
+          "sec": 36.014,
+          "image": "https://odyssora.com/a/c-XOIn54f57Sg.webp",
+          "files": [
+            "https://odyssora.com/own/XOIn54f57Sg.mp4"
+          ],
+          "portrait": "https://odyssora.com/m/XOIn54f57Sg_p.webp"
         }
       ],
       "wide": "https://odyssora.com/m/h_energy_w.webp",
