@@ -1,5 +1,5 @@
 /* 껍데기(글, 코드, 글꼴)만 담아 둔다. 화면은 늘 새것을 먼저 받고, 신호가 없을 때만 담아 둔 것을 쓴다. */
-const V='od-7d1c4d35',B='/',SHELL=[B,B+'app.7d1c4d35.js',B+'style.7d1c4d35.css',B+'font/jost.7d1c4d35.woff',B+'icon/icon-192.png'];
+const V='od-864a2e4b',B='/',SHELL=[B,B+'app.864a2e4b.js',B+'style.864a2e4b.css',B+'font/jost.864a2e4b.woff',B+'icon/icon-192.png'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(V).then(c=>c.addAll(SHELL)))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('od-')&&n!==V).map(n=>caches.delete(n)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{

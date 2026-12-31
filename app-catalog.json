@@ -23,11 +23,11 @@
       "regions": [],
       "by": {
         "en": "ORBITWORKS",
-        "ko": "오빗웍스"
+        "ko": "오빗웍스 ORBITWORKS"
       },
       "credit": {
         "en": "An ORBITWORKS production",
-        "ko": "오빗웍스 제작"
+        "ko": "오빗웍스 ORBITWORKS 제작"
       },
       "license": "ODYSSORA original",
       "source": "https://odyssora.com/film/",
@@ -76,11 +76,11 @@
       "regions": [],
       "by": {
         "en": "ORBITWORKS",
-        "ko": "오빗웍스"
+        "ko": "오빗웍스 ORBITWORKS"
       },
       "credit": {
         "en": "An ORBITWORKS production",
-        "ko": "오빗웍스 제작"
+        "ko": "오빗웍스 ORBITWORKS 제작"
       },
       "license": "ODYSSORA original",
       "source": "https://odyssora.com/orbit/",
@@ -229,11 +229,11 @@
       "regions": [],
       "by": {
         "en": "HONGTAROT",
-        "ko": "홍타로"
+        "ko": "홍타로 HONGTAROT"
       },
       "credit": {
         "en": "A HONGTAROT production",
-        "ko": "홍타로 제작"
+        "ko": "홍타로 HONGTAROT 제작"
       },
       "license": "ODYSSORA original",
       "source": "https://odyssora.com/chair/",
@@ -339,12 +339,12 @@
       },
       "regions": [],
       "by": {
-        "en": "The Ant and the Big Shot",
-        "ko": "개미와 거물"
+        "en": "MOONFOLD",
+        "ko": "문폴드 MOONFOLD"
       },
       "credit": {
-        "en": "An ODYSSORA original series",
-        "ko": "오디소라 오리지널 시리즈"
+        "en": "A MOONFOLD production",
+        "ko": "문폴드 MOONFOLD 제작"
       },
       "license": "ODYSSORA original",
       "source": "https://odyssora.com/ant/",
@@ -378,7 +378,7 @@
         {
           "id": "-LOEGhFQiFk",
           "title": {
-            "en": "할머니는 왜 네 글자를 지웠을까?",
+            "en": "What Came After If?",
             "ko": "할머니는 왜 네 글자를 지웠을까?"
           },
           "yt": "-LOEGhFQiFk",
@@ -396,8 +396,8 @@
       "id": "dots",
       "kind": "short",
       "title": {
-        "en": "The Dot Atlas",
-        "ko": "도트백과"
+        "en": "NIGHT SEAM",
+        "ko": "나이트심 NIGHT SEAM"
       },
       "about": {
         "en": "A map of the underground. It opens one square at a time.",
@@ -405,12 +405,12 @@
       },
       "regions": [],
       "by": {
-        "en": "The Dot Atlas",
-        "ko": "도트백과"
+        "en": "NIGHT SEAM",
+        "ko": "나이트심 NIGHT SEAM"
       },
       "credit": {
-        "en": "A Dot Atlas production",
-        "ko": "도트백과 제작"
+        "en": "A NIGHT SEAM production",
+        "ko": "나이트심 NIGHT SEAM 제작"
       },
       "license": "ODYSSORA original",
       "source": "https://odyssora.com/dots/",
@@ -670,173 +670,6 @@
       ],
       "wide": "https://odyssora.com/m/h_dots_w.webp",
       "portrait": "https://odyssora.com/m/h_dots_p.webp"
-    },
-    {
-      "id": "energy",
-      "kind": "short",
-      "title": {
-        "en": "It All Comes Down to Energy",
-        "ko": "에너지"
-      },
-      "about": {
-        "en": "Follow anything far enough and you reach a power line.",
-        "ko": "무엇이든 끝까지 따라가면 전깃줄이 나옵니다."
-      },
-      "regions": [],
-      "by": {
-        "en": "NODE",
-        "ko": "노드"
-      },
-      "credit": {
-        "en": "A NODE production",
-        "ko": "노드 제작"
-      },
-      "license": "ODYSSORA original",
-      "source": "https://odyssora.com/energy/",
-      "episodes": [
-        {
-          "id": "xcRsqb3AAo4",
-          "title": {
-            "en": "Too Good to Waste",
-            "ko": "남는 햇빛, 아까워서"
-          },
-          "yt": "xcRsqb3AAo4",
-          "sec": 22.016,
-          "image": "https://odyssora.com/a/c-xcRsqb3AAo4.webp",
-          "files": [
-            "https://odyssora.com/own/xcRsqb3AAo4.mp4"
-          ],
-          "portrait": "https://odyssora.com/m/xcRsqb3AAo4_p.webp"
-        },
-        {
-          "id": "EMA2i4qEuJI",
-          "title": {
-            "en": "One Notch, One Sweater",
-            "ko": "한 칸에 한 벌"
-          },
-          "yt": "EMA2i4qEuJI",
-          "sec": 20.015601,
-          "image": "https://odyssora.com/a/c-EMA2i4qEuJI.webp",
-          "files": [
-            "https://odyssora.com/own/EMA2i4qEuJI.mp4"
-          ],
-          "portrait": "https://odyssora.com/m/EMA2i4qEuJI_p.webp"
-        },
-        {
-          "id": "ChTH91asjG0",
-          "title": {
-            "en": "The Cheapest Taxi in the World",
-            "ko": "세상에서 제일 싼 택시"
-          },
-          "yt": "ChTH91asjG0",
-          "sec": 23.253,
-          "image": "https://odyssora.com/a/c-ChTH91asjG0.webp",
-          "files": [
-            "https://odyssora.com/own/ChTH91asjG0.mp4"
-          ],
-          "portrait": "https://odyssora.com/m/ChTH91asjG0_p.webp"
-        },
-        {
-          "id": "AjcahXFYO90",
-          "title": {
-            "en": "Now Serving: One Streetlight",
-            "ko": "번호표 뽑는 가로등"
-          },
-          "yt": "AjcahXFYO90",
-          "sec": 24.0,
-          "image": "https://odyssora.com/a/c-AjcahXFYO90.webp",
-          "files": [
-            "https://odyssora.com/own/AjcahXFYO90.mp4"
-          ],
-          "portrait": "https://odyssora.com/m/AjcahXFYO90_p.webp"
-        },
-        {
-          "id": "M27EtIjIsks",
-          "title": {
-            "en": "Twenty Years of Nuclear, Please",
-            "ko": "아마존이 원전을 20년 치 계약했다"
-          },
-          "yt": "M27EtIjIsks",
-          "sec": 39.253,
-          "image": "https://odyssora.com/a/c-M27EtIjIsks.webp",
-          "files": [
-            "https://odyssora.com/own/M27EtIjIsks.mp4"
-          ],
-          "portrait": "https://odyssora.com/m/M27EtIjIsks_p.webp"
-        },
-        {
-          "id": "JO9MeyJtFb0",
-          "title": {
-            "en": "Three Degrees Cooler",
-            "ko": "23도를 20도로 낮추면 한 달 2만 원?"
-          },
-          "yt": "JO9MeyJtFb0",
-          "sec": 43.605,
-          "image": "https://odyssora.com/a/c-JO9MeyJtFb0.webp",
-          "files": [
-            "https://odyssora.com/own/JO9MeyJtFb0.mp4"
-          ],
-          "portrait": "https://odyssora.com/m/JO9MeyJtFb0_p.webp"
-        },
-        {
-          "id": "ZqlF_U3efOE",
-          "title": {
-            "en": "The 16,313-Megawatt Gap",
-            "ko": "미국 최대 전력망에 생긴 16,313MW 빈틈"
-          },
-          "yt": "ZqlF_U3efOE",
-          "sec": 42.837,
-          "image": "https://odyssora.com/a/c-ZqlF_U3efOE.webp",
-          "files": [
-            "https://odyssora.com/own/ZqlF_U3efOE.mp4"
-          ],
-          "portrait": "https://odyssora.com/m/ZqlF_U3efOE_p.webp"
-        },
-        {
-          "id": "pfKK7Khfn5A",
-          "title": {
-            "en": "Frozen, Except on the Back",
-            "ko": "우리 집 전기세 동결? 고지서 뒤 월 2,370원"
-          },
-          "yt": "pfKK7Khfn5A",
-          "sec": 39.637,
-          "image": "https://odyssora.com/a/c-pfKK7Khfn5A.webp",
-          "files": [
-            "https://odyssora.com/own/pfKK7Khfn5A.mp4"
-          ],
-          "portrait": "https://odyssora.com/m/pfKK7Khfn5A_p.webp"
-        },
-        {
-          "id": "x3DeR_fRtM8",
-          "title": {
-            "en": "The Plant That Can’t Retire",
-            "ko": "은퇴 금지된 발전소, 우리 집 전기세 3만 원?"
-          },
-          "yt": "x3DeR_fRtM8",
-          "sec": 39.338,
-          "image": "https://odyssora.com/a/c-x3DeR_fRtM8.webp",
-          "files": [
-            "https://odyssora.com/own/x3DeR_fRtM8.mp4"
-          ],
-          "portrait": "https://odyssora.com/m/x3DeR_fRtM8_p.webp"
-        },
-        {
-          "id": "XOIn54f57Sg",
-          "title": {
-            "en": "The 500,000-Won Question",
-            "ko": "배터리 수출 환급이 사라지면 차값도 50만 원 오를까요?"
-          },
-          "yt": "XOIn54f57Sg",
-          "sec": 36.014,
-          "image": "https://odyssora.com/a/c-XOIn54f57Sg.webp",
-          "files": [
-            "https://odyssora.com/own/XOIn54f57Sg.mp4"
-          ],
-          "portrait": "https://odyssora.com/m/XOIn54f57Sg_p.webp"
-        }
-      ],
-      "wide": "https://odyssora.com/m/h_energy_w.webp",
-      "portrait": "https://odyssora.com/m/h_energy_p.webp"
     },
     {
       "id": "tears-of-steel-2012",
