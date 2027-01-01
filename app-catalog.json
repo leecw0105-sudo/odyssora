@@ -327,6 +327,103 @@
       "portrait": "https://odyssora.com/m/h_chair_p.webp"
     },
     {
+      "id": "fortune",
+      "kind": "short",
+      "title": {
+        "en": "Fortune Stories",
+        "ko": "운세 이야기"
+      },
+      "about": {
+        "en": "Ask about the new year and the cards change the subject.",
+        "ko": "새해 운세를 물었더니, 카드 한 장이 딴소리를 합니다."
+      },
+      "regions": [],
+      "by": {
+        "en": "HONGTAROT",
+        "ko": "홍타로 HONGTAROT"
+      },
+      "credit": {
+        "en": "A HONGTAROT production",
+        "ko": "홍타로 HONGTAROT 제작"
+      },
+      "license": "ODYSSORA original",
+      "source": "https://odyssora.com/fortune/",
+      "episodes": [
+        {
+          "id": "7e_-WCdTmKo",
+          "title": {
+            "en": "새해 운세를 봤는데, 쪽박 카드가 나왔다 | 홍타로",
+            "ko": "새해 운세를 봤는데, 쪽박 카드가 나왔다 | 홍타로"
+          },
+          "yt": "7e_-WCdTmKo",
+          "sec": 62.5,
+          "image": "https://odyssora.com/a/c-7e_-WCdTmKo.webp",
+          "files": [
+            "https://odyssora.com/own/7e_-WCdTmKo.mp4"
+          ],
+          "portrait": "https://odyssora.com/m/7e_-WCdTmKo_p.webp"
+        },
+        {
+          "id": "D8yW7rs5tFM",
+          "title": {
+            "en": "전화를 끊자마자 한 혼잣말이 들리는 카드 | 홍타로",
+            "ko": "전화를 끊자마자 한 혼잣말이 들리는 카드 | 홍타로"
+          },
+          "yt": "D8yW7rs5tFM",
+          "sec": 54.666667,
+          "image": "https://odyssora.com/a/c-D8yW7rs5tFM.webp",
+          "files": [
+            "https://odyssora.com/own/D8yW7rs5tFM.mp4"
+          ],
+          "portrait": "https://odyssora.com/m/D8yW7rs5tFM_p.webp"
+        },
+        {
+          "id": "gtDFbYk3x7s",
+          "title": {
+            "en": "삼재 버스에 갇힌 아들, 엄마가 옆자리에 탔다 | 홍타로",
+            "ko": "삼재 버스에 갇힌 아들, 엄마가 옆자리에 탔다 | 홍타로"
+          },
+          "yt": "gtDFbYk3x7s",
+          "sec": 56.958333,
+          "image": "https://odyssora.com/a/c-gtDFbYk3x7s.webp",
+          "files": [
+            "https://odyssora.com/own/gtDFbYk3x7s.mp4"
+          ],
+          "portrait": "https://odyssora.com/m/gtDFbYk3x7s_p.webp"
+        },
+        {
+          "id": "11jhUrRix3A",
+          "title": {
+            "en": "올해 삼재가 끝나는 세 동물이 점집에 왔다 | 홍타로",
+            "ko": "올해 삼재가 끝나는 세 동물이 점집에 왔다 | 홍타로"
+          },
+          "yt": "11jhUrRix3A",
+          "sec": 48.0,
+          "image": "https://odyssora.com/a/c-11jhUrRix3A.webp",
+          "files": [
+            "https://odyssora.com/own/11jhUrRix3A.mp4"
+          ],
+          "portrait": "https://odyssora.com/m/11jhUrRix3A_p.webp"
+        },
+        {
+          "id": "39Qlw9uiO9E",
+          "title": {
+            "en": "누르면 부장님 입이 닫히는 타로 카드 | 홍타로",
+            "ko": "누르면 부장님 입이 닫히는 타로 카드 | 홍타로"
+          },
+          "yt": "39Qlw9uiO9E",
+          "sec": 67.958333,
+          "image": "https://odyssora.com/a/c-39Qlw9uiO9E.webp",
+          "files": [
+            "https://odyssora.com/own/39Qlw9uiO9E.mp4"
+          ],
+          "portrait": "https://odyssora.com/m/39Qlw9uiO9E_p.webp"
+        }
+      ],
+      "wide": "https://odyssora.com/m/h_fortune_w.webp",
+      "portrait": "https://odyssora.com/m/h_fortune_p.webp"
+    },
+    {
       "id": "ant",
       "kind": "film",
       "title": {
@@ -404,6 +501,61 @@
       ],
       "wide": "https://odyssora.com/m/h_ant_w.webp",
       "portrait": "https://odyssora.com/m/h_ant_p.webp"
+    },
+    {
+      "id": "tales",
+      "kind": "short",
+      "title": {
+        "en": "Short Tales",
+        "ko": "짧은 이야기"
+      },
+      "about": {
+        "en": "The mountain sneezed, and spring arrived.",
+        "ko": "산이 재채기를 한 번 하자, 봄이 왔습니다."
+      },
+      "regions": [],
+      "by": {
+        "en": "MOONFOLD",
+        "ko": "문폴드 MOONFOLD"
+      },
+      "credit": {
+        "en": "A MOONFOLD production",
+        "ko": "문폴드 MOONFOLD 제작"
+      },
+      "license": "ODYSSORA original",
+      "source": "https://odyssora.com/tales/",
+      "episodes": [
+        {
+          "id": "qctUx_zhbaM",
+          "title": {
+            "en": "Who Tickles a Sleeping Mountain?",
+            "ko": "잠든 산의 코를 간질이면"
+          },
+          "yt": "qctUx_zhbaM",
+          "sec": 30.009333,
+          "image": "https://odyssora.com/a/c-qctUx_zhbaM.webp",
+          "files": [
+            "https://odyssora.com/own/qctUx_zhbaM.mp4"
+          ],
+          "portrait": "https://odyssora.com/m/qctUx_zhbaM_p.webp"
+        },
+        {
+          "id": "14P_cqHTI0I",
+          "title": {
+            "en": "Tea for an Upside-Down Village",
+            "ko": "거꾸로 매달린 마을에 차 한 잔을 보냈다"
+          },
+          "yt": "14P_cqHTI0I",
+          "sec": 30.0,
+          "image": "https://odyssora.com/a/c-14P_cqHTI0I.webp",
+          "files": [
+            "https://odyssora.com/own/14P_cqHTI0I.mp4"
+          ],
+          "portrait": "https://odyssora.com/m/14P_cqHTI0I_p.webp"
+        }
+      ],
+      "wide": "https://odyssora.com/m/h_tales_w.webp",
+      "portrait": "https://odyssora.com/m/h_tales_p.webp"
     },
     {
       "id": "dots",

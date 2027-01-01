@@ -1,6 +1,6 @@
-@font-face{font-family:Jost;src:url(font/jost.864a2e4b.woff) format("woff");font-weight:100 900;font-display:swap}
-@font-face{font-family:Kr;src:url(font/ko.864a2e4b.woff) format("woff");font-weight:400;font-display:swap;unicode-range:U+1100-11FF,U+3000-303F,U+3130-318F,U+AC00-D7AF,U+2190,U+2192,U+266A}
-@font-face{font-family:Kr;src:url(font/ko6.864a2e4b.woff) format("woff");font-weight:600;font-display:swap;unicode-range:U+1100-11FF,U+3000-303F,U+3130-318F,U+AC00-D7AF,U+2190,U+2192,U+266A}
+@font-face{font-family:Jost;src:url(font/jost.06551b96.woff) format("woff");font-weight:100 900;font-display:swap}
+@font-face{font-family:Kr;src:url(font/ko.06551b96.woff) format("woff");font-weight:400;font-display:swap;unicode-range:U+1100-11FF,U+3000-303F,U+3130-318F,U+AC00-D7AF,U+2190,U+2192,U+266A}
+@font-face{font-family:Kr;src:url(font/ko6.06551b96.woff) format("woff");font-weight:600;font-display:swap;unicode-range:U+1100-11FF,U+3000-303F,U+3130-318F,U+AC00-D7AF,U+2190,U+2192,U+266A}
 :root{--bg:#050609;--ink:#F6F3EC;--sun:#FFF1DA;--gold:#F6C889;--dusk:#8E6A45;--soft:rgba(246,243,236,.72);
 --ease:cubic-bezier(.22,.7,.12,1);--pad:22px;--safe:env(safe-area-inset-bottom,0px);--sb:calc(var(--safe) + var(--dock,0px));--st:env(safe-area-inset-top,0px);--peek:88px}
 *{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
